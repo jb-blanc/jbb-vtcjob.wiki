@@ -96,7 +96,7 @@ Config.VTC = {
 | peds_model | {'ped_model', ...} | List of ped models that can be spawned for drive |
 
 **Warning :** When adding new ped models to the list, you'll have to regenerate the [client/peds_hashes.lua](https://github.com/jb-blanc/jbb-vtcjob/blob/main/client/peds_hashes.lua)
-Go to this page to see how to do it.
+Go to [this page](https://github.com/jb-blanc/jbb-vtcjob/wiki/How%E2%80%90To#generate-new-ped_hasheslua) to see how to do it.
 
 
 ## Player
