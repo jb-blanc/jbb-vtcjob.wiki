@@ -83,11 +83,34 @@ Config.VTC = {
 ```
 | key | values | description |
 |-----|--------|-------------|
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| min_wait_time | 3000 | Min time before the next NPC course generation |
+| max_wait_time | 15000 | Max time before the next NPC course generation |
+| peds_radius_spawn | 3 | Radius for NPC peds to spawn around the location |
+| max_number_of_ped | 3 | Max number of Peds generated for a drive request |
+| money_per_meter | 0.5 | Money cost per meters in the course |
+| min_distance | 500 | Minimum distance between the pickup location and destination |
+| range_min_maxspeed | 80 | Minimum Max Speed for max speed requirement on NPC courses |
+| range_max_maxspeed | 120 | Maximum Max Speed for max speed requirement on NPC courses |
+| range_min_minspeed | 20 | Minimum Min Speed for min speed requirement on NPC courses |
+| range_max_minspeed | 50 | Maximum Min Speed for min speed requirement on NPC courses |
+| peds_model | {'ped_model', ...} | List of ped models that can be spawned for drive |
 
+**Warning :** When adding new ped models to the list, you'll have to regenerate the [client/peds_hashes.lua](https://github.com/jb-blanc/jbb-vtcjob/blob/main/client/peds_hashes.lua)
+Go to this page to see how to do it.
+
+
+## Player
+```lua
+Config.VTC = {
+    ...
+    player = {
+        commission = 0.3
+    },
+}
+```
+| key | values | description |
+|-----|--------|-------------|
+| commission | 0.3 | Percentage of the drive price that will be earned by the driver. 0.3 means 30% |
 
 # Config.VTCLocation
 Those are the different locations on the map where NPC will spawn or ask to be transported to.
