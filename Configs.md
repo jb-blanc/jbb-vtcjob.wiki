@@ -1,3 +1,14 @@
+# Config
+You can choose the framework you use by changing `Config.framework`.
+```lua
+
+Config.framework = 'QBCore' -- ESX or QBCore
+
+```
+Supported frameworks : 
+* ESX : tested on 2024-02-20
+* QBCore : tested on 2024-02-20
+
 # Config.VTC
 ## General
 ```lua
