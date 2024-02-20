@@ -1,4 +1,4 @@
-# Config
+# Framework
 You can choose the framework you use by changing `Config.framework`.
 ```lua
 
