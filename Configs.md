@@ -14,6 +14,7 @@ Supported frameworks :
 ```lua
 Config.VTC = {
     general = {
+        npc_drives_enabled = true,
         speed_unit = "MPH",
         job_required = "uverx_driver",
         item_required = "uverx_license",
@@ -23,6 +24,7 @@ Config.VTC = {
 ```
 | key | values | description |
 |-----|--------|-------------|
+| npc_drives_enabled | true/false | Enable or disable the NPC drives generation (false = only player drives will be showed) |
 | speed_unit | MPH/KPH | This will change the speed unit used in script |
 | job_required | *job_name* / nil | You can define the job required to be a driver, `nil` means no job required |
 | item_required | *item_name* / nil | You can define an item to be required to be a drive, `nil` means no item required |
